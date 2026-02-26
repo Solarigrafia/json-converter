@@ -1,0 +1,30 @@
+{
+    "default": {
+        "kod": [
+            "kod",
+            "sku",
+            "symbol",
+            "indeks",
+            "index",
+            "code"
+        ],
+        "nazwa": [
+            "nazwa",
+            "name",
+            "produkt",
+            "product",
+            "itemname"
+        ],
+        "cena": [
+            "cena netto",
+            "netto",
+            "cena",
+            "price",
+            "netprice"
+        ],
+        "kategoria": [
+            "kategoria",
+            "category"
+        ]
+    }
+}

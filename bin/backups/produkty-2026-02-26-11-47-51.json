@@ -1,0 +1,114 @@
+[
+    {
+        "seq": 1,
+        "kod": "ABM-Z-PD-16-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 16 Z OSŁONKĄ I  SZYLDEM CHROM",
+        "cena": 5.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 2,
+        "kod": "ABM-Z-P-16-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA KRATĘ 16  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 5.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 3,
+        "kod": "ABM-Z-P-20-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA KRATĘ 20 CHROM",
+        "cena": 2.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 4,
+        "kod": "ABM-Z-P-26-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA KRATĘ 26  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 6.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 5,
+        "kod": "ABM-Z-P-30-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA KRATĘ 30 CHROM",
+        "cena": 2.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 6,
+        "kod": "ABM-Z-PD-15-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 15 CHROM",
+        "cena": 3.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 7,
+        "kod": "ABM-Z-PD-20-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 20 CHROM",
+        "cena": 3.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 8,
+        "kod": "ABM-Z-PD-26-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 26 Z OSŁONKĄ I  SZYLDEM CHROM",
+        "cena": 7.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 9,
+        "kod": "ABM-Z-PD-30-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 30 CHROM",
+        "cena": 3.9,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 10,
+        "kod": "ABM-Z-WC",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA CZAPKI",
+        "cena": 6.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 11,
+        "kod": "ABM-Z-WP",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA PIŁKĘ",
+        "cena": 5.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 12,
+        "kod": "ABM-Z-Z-CH",
+        "nazwa": "ZAWIESZKA NA KRATĘ ZYGZAK CHROMOWANA",
+        "cena": 6.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 13,
+        "kod": "ABM-ZS-7B-CH",
+        "nazwa": "ZAWIESZKA NA ŚCIANĘ Z 7 BOLCAMI CHROMOWANA",
+        "cena": 8.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 14,
+        "kod": "ABM-Z-P-15-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15CM CHROM",
+        "cena": 2.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 15,
+        "kod": "ABM-Z-P-15-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 3.9,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 16,
+        "kod": "ABM-Z-P-25-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 25CM CHROM",
+        "cena": 2.4,
+        "kategoria": "próba"
+    }
+]

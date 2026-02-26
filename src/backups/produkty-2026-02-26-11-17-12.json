@@ -1,0 +1,86 @@
+[
+    {
+        "seq": 1,
+        "kod": "ABM-K-Z-P20-C",
+        "nazwa": "ZAWIESZKA NA KRATĘ POJEDYNCZA 20 CM CZARNA",
+        "cena": 2.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 2,
+        "kod": "ABM-Z-PD-16-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 16 Z OSŁONKĄ I  SZYLDEM CHROM",
+        "cena": 5.6,
+        "kategoria": "12"
+    },
+    {
+        "seq": 3,
+        "kod": "ABM-Z-PD-20-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 20 CHROM",
+        "cena": 3.6,
+        "kategoria": "12"
+    },
+    {
+        "seq": 4,
+        "kod": "ABM-Z-PD-26-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 26 Z OSŁONKĄ I  SZYLDEM CHROM",
+        "cena": 7.3,
+        "kategoria": "12"
+    },
+    {
+        "seq": 5,
+        "kod": "ABM-Z-PD-30-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA KRATĘ 30 CHROM",
+        "cena": 3.9,
+        "kategoria": "12"
+    },
+    {
+        "seq": 6,
+        "kod": "ABM-Z-WC",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA CZAPKI",
+        "cena": 6.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 7,
+        "kod": "ABM-Z-WP",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA PIŁKĘ",
+        "cena": 5.5,
+        "kategoria": "12"
+    },
+    {
+        "seq": 8,
+        "kod": "ABM-Z-Z-CH",
+        "nazwa": "ZAWIESZKA NA KRATĘ ZYGZAK CHROMOWANA",
+        "cena": 6.6,
+        "kategoria": "12"
+    },
+    {
+        "seq": 9,
+        "kod": "ABM-ZS-7B-CH",
+        "nazwa": "ZAWIESZKA NA ŚCIANĘ Z 7 BOLCAMI CHROMOWANA",
+        "cena": 8.5,
+        "kategoria": "12"
+    },
+    {
+        "seq": 10,
+        "kod": "ABM-Z-P-15-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15CM CHROM",
+        "cena": 2.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 11,
+        "kod": "ABM-Z-P-15-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 3.9,
+        "kategoria": "12"
+    },
+    {
+        "seq": 12,
+        "kod": "ABM-Z-P-25-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 25CM CHROM",
+        "cena": 2.4,
+        "kategoria": "12"
+    }
+]

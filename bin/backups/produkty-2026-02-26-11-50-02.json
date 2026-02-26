@@ -1,0 +1,891 @@
+[
+    {
+        "seq": 17,
+        "kod": "ABM-OW-DC",
+        "nazwa": "DRZEWKO CYTRYNOWE SZTUCZNE",
+        "cena": 132.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 18,
+        "kod": "JE-T-DDB-CI",
+        "nazwa": "TORS DAMSKI DŁUGI DUŻY BIUST CIELISTY",
+        "cena": 46.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 19,
+        "kod": "JE-T-DDS-CI",
+        "nazwa": "TORS DAMSKI DŁUGI SKRĘCONY CIELISTY",
+        "cena": 49.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 20,
+        "kod": "JE-T-DSB-CI",
+        "nazwa": "TORS DAMSKI ŚREDNI DUŻY BIUST CIELISTY",
+        "cena": 46.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 21,
+        "kod": "ABM-G-B",
+        "nazwa": "GŁOWA BIAŁA",
+        "cena": 64.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 22,
+        "kod": "ABM-G-CI",
+        "nazwa": "GŁOWA CIELISTA",
+        "cena": 64.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 23,
+        "kod": "ABM-G-C",
+        "nazwa": "GŁOWA CZARNA",
+        "cena": 64.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 24,
+        "kod": "PO-G-S-B",
+        "nazwa": "GŁOWA STYROPIANOWA BIAŁA",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 25,
+        "kod": "KA-07",
+        "nazwa": "FOLIA 300/0.86",
+        "cena": 11.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 26,
+        "kod": "KA-08",
+        "nazwa": "FOLIA 45",
+        "cena": 16.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 27,
+        "kod": "TM-04-CZ",
+        "nazwa": "TAŚMA 09X66 CZERWONA",
+        "cena": 4.15,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 28,
+        "kod": "TM-04-Z",
+        "nazwa": "TAŚMA 09X66 ZIELONA",
+        "cena": 4.15,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 29,
+        "kod": "MI-BLI-2R-B-05",
+        "nazwa": "TAŚMA BLITZ 2 RZĘDOWA BIAŁA",
+        "cena": 17.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 30,
+        "kod": "MI-BLI-2R-CZ-05",
+        "nazwa": "TAŚMA BLITZ 2 RZĘDOWA CZERWONA",
+        "cena": 22.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 31,
+        "kod": "MI-BLI-2R-PO-05",
+        "nazwa": "TAŚMA BLITZ 2 RZĘDOWA POMARAŃCZOWA",
+        "cena": 22.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 32,
+        "kod": "MI-BLI-2R-Z-05",
+        "nazwa": "TAŚMA BLITZ 2 RZĘDOWA ZIELONA",
+        "cena": 22.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 33,
+        "kod": "MI-BLI-2R-ZT-05",
+        "nazwa": "TAŚMA BLITZ 2 RZĘDOWA ŻÓŁTA",
+        "cena": 22.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 34,
+        "kod": "KA-03",
+        "nazwa": "MIKRO MAX ODCINACZ DO FOLII",
+        "cena": 160.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 35,
+        "kod": "KA-04",
+        "nazwa": "MIKRO MAX D ODCINACZ DO FOLII",
+        "cena": 205.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 36,
+        "kod": "ET-BB-A6",
+        "nazwa": "BLOK BIUROWY A6",
+        "cena": 3.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 37,
+        "kod": "ET-BL-A4",
+        "nazwa": "BLOK LISTOWY A4",
+        "cena": 9.2,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 38,
+        "kod": "ET-BL-A5",
+        "nazwa": "BLOK LISTOWY A5",
+        "cena": 5.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 39,
+        "kod": "ET-CL-A4-D",
+        "nazwa": "CLIPBOARD A4 DESKA",
+        "cena": 9.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 40,
+        "kod": "ET-CL-A5-D",
+        "nazwa": "CLIPBOARD A5 DESKA",
+        "cena": 7.55,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 41,
+        "kod": "ET-CLIP-25",
+        "nazwa": "CLIP 25MM",
+        "cena": 0.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 42,
+        "kod": "ET-CLIP-32",
+        "nazwa": "CLIP 32MM",
+        "cena": 0.43,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 43,
+        "kod": "ET-CLIP-41",
+        "nazwa": "CLIP 41MM",
+        "cena": 0.7,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 44,
+        "kod": "ET-CLIP-51",
+        "nazwa": "CLIP 51MM",
+        "cena": 1.05,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 45,
+        "kod": "ET-D-I-C",
+        "nazwa": "DŁUGOPIS INKJOY CZARNY",
+        "cena": 2.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 46,
+        "kod": "ET-D-I-N",
+        "nazwa": "DŁUGOPIS INKJOY NIEBIESKI",
+        "cena": 2.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 47,
+        "kod": "ET-D-Z",
+        "nazwa": "DŁUGOPIS ŻELOWY",
+        "cena": 2.2,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 48,
+        "kod": "ET-D-Z-C",
+        "nazwa": "DŁUGOPIS ŻELOWY CZARNY",
+        "cena": 2.2,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 49,
+        "kod": "ET-D-Z-N",
+        "nazwa": "DŁUGOPIS ŻELOWY NIEBIESKI",
+        "cena": 2.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 50,
+        "kod": "ET-DZ-E-837",
+        "nazwa": "DZIURKACZ EAGLE 837",
+        "cena": 18.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 51,
+        "kod": "ET-G-E-898S",
+        "nazwa": "GILOTYNKA EAGLE 898S",
+        "cena": 12.7,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 52,
+        "kod": "ET-GR-0,5KG",
+        "nazwa": "GUMKA RECEPTURKA 0,5KG",
+        "cena": 22.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 53,
+        "kod": "ET-K-A4",
+        "nazwa": "KOSZULKI A4",
+        "cena": 11.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 54,
+        "kod": "ET-KOP-C6",
+        "nazwa": "KOPERTA C6 BUSINESS",
+        "cena": 8.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 55,
+        "kod": "ET-KUB-HAS",
+        "nazwa": "KUBIK HAS",
+        "cena": 12.9,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 56,
+        "kod": "ET-M-CENTR-C",
+        "nazwa": "MARKER CENTROPEN CZARNY",
+        "cena": 2.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 57,
+        "kod": "ET-M-CENTR-CZ",
+        "nazwa": "MARKER CENTROPEN CZERWONY",
+        "cena": 2.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 58,
+        "kod": "ET-M-COLI-C",
+        "nazwa": "MARKER COLI CZARNY",
+        "cena": 6.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 59,
+        "kod": "ET-M-COLI-CZ",
+        "nazwa": "MARKER COLI CZERWONY",
+        "cena": 5.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 60,
+        "kod": "ET-M-KR-B",
+        "nazwa": "MARKER KREDOWY TO-292 BIAŁY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 61,
+        "kod": "ET-M-KR-CZ",
+        "nazwa": "MARKER KREDOWY TO-292 CZERWONY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 62,
+        "kod": "ET-M-KR-GO-B",
+        "nazwa": "MARKER KREDOWY OKRĄGLYTO-293 BIAŁY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 63,
+        "kod": "ET-M-KR-GS-B",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 BIAŁY",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 64,
+        "kod": "ET-M-KR-GS-CZ",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 CZERWONY",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 65,
+        "kod": "ET-M-KR-GS-N",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 NIEBIESKI",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 66,
+        "kod": "ET-M-KR-GS-PO",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 POMARAŃCZ",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 67,
+        "kod": "ET-M-KR-GS-R",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 RÓŻOWY",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 68,
+        "kod": "ET-M-KR-GS-Z",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 ZIELONY",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 69,
+        "kod": "ET-M-KR-GS-ZT",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-290 ŻÓŁTY",
+        "cena": 15.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 70,
+        "kod": "ET-M-KR-PO",
+        "nazwa": "MARKER KREDOWY TO-292 POMARAŃCZ",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 71,
+        "kod": "ET-M-KR-R",
+        "nazwa": "MARKER KREDOWY TO-292 RÓŻOWY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 72,
+        "kod": "ET-M-KR-S-B",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 BIAŁY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 73,
+        "kod": "ET-M-KR-S-CZ",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 CZERWONY",
+        "cena": 11.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 74,
+        "kod": "ET-M-KR-S-N",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 NIEBIESKI",
+        "cena": 11.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 75,
+        "kod": "ET-M-KR-S-PO",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 POMARAŃCZ",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 76,
+        "kod": "ET-M-KR-S-R",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 RÓŻOWY",
+        "cena": 11.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 77,
+        "kod": "ET-M-KR-S-Z",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 ZIELONY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 78,
+        "kod": "ET-M-KR-S-ZT",
+        "nazwa": "MARKER KREDOWY ŚCIĘTY TO-291 ŻÓŁTY",
+        "cena": 11.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 79,
+        "kod": "ET-M-KR-Z",
+        "nazwa": "MARKER KREDOWY TO-292 ZIELONY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 80,
+        "kod": "ET-M-KR-ZT",
+        "nazwa": "MARKER KREDOWY TO-292 ŻÓŁTY",
+        "cena": 12.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 81,
+        "kod": "ET-NS-38X50",
+        "nazwa": "NOTES SAMOPRZYLEPNY 38X50",
+        "cena": 1.25,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 82,
+        "kod": "ET-NS-76X76",
+        "nazwa": "NOTES SAMOPRZYLEPNY 76X76",
+        "cena": 1.75,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 83,
+        "kod": "ET-NZ-GR-14",
+        "nazwa": "NOŻYCZKI GUMOWA RĄCZKA 14",
+        "cena": 6.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 84,
+        "kod": "ET-NZ-GR-21,5",
+        "nazwa": "NOŻYCZKI GUMOWA RĄCZKA 21,5",
+        "cena": 10.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 85,
+        "kod": "ET-S-32",
+        "nazwa": "SPINACZ BIUROWY 32MM",
+        "cena": 1.77,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 86,
+        "kod": "ET-SEG-A4-VPE",
+        "nazwa": "SEGREGATOR A4 VPE",
+        "cena": 10.15,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 87,
+        "kod": "ET-SK-A4-E",
+        "nazwa": "SKOROSZYT A4 ELITE",
+        "cena": 1.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 88,
+        "kod": "ET-SZ-PLAST-D",
+        "nazwa": "SZUFLADA PLAST DYMNA",
+        "cena": 14.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 89,
+        "kod": "ET-WK-N-B",
+        "nazwa": "WKŁAD DO KUBIKA NIEKLEJONY BIAŁY",
+        "cena": 4.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 90,
+        "kod": "ET-WK-N-K",
+        "nazwa": "WKŁAD DO KUBIKA NIEKLEJONY KOLOR",
+        "cena": 4.55,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 91,
+        "kod": "ET-Z-A4-K-96",
+        "nazwa": "ZESZYT A4 KRATKA 96 TWARDA OPRAWA",
+        "cena": 10.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 92,
+        "kod": "ET-ZAK-CEN-PO",
+        "nazwa": "ZAKREŚLACZ POMARAŃCZOWY",
+        "cena": 2.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 93,
+        "kod": "ET-ZAK-CEN-RO",
+        "nazwa": "ZAKREŚLACZ RÓŻOWY",
+        "cena": 2.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 94,
+        "kod": "ET-ZAK-CEN-Z",
+        "nazwa": "ZAKREŚLACZ CENTROPEN ZIELONY",
+        "cena": 2.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 95,
+        "kod": "ET-ZAK-CEN-ZT",
+        "nazwa": "ZAKREŚLACZ ŻÓŁTY",
+        "cena": 2.85,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 96,
+        "kod": "ET-ZAK-TOM-Z",
+        "nazwa": "ZAKREŚLACZ TOMA ZIELONY",
+        "cena": 3.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 97,
+        "kod": "ET-ZAK-TOM-ZT",
+        "nazwa": "ZAKREŚLACZ TOMA ŻÓŁTY",
+        "cena": 3.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 98,
+        "kod": "KR-C-KR-10,4X10,5",
+        "nazwa": "CENÓWKA KREDOWA 10,4X10,5 10 SZT",
+        "cena": 17.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 99,
+        "kod": "KR-C-KR-15,5X11",
+        "nazwa": "CENÓWKA KREDOWA 15,5X11 10 SZT",
+        "cena": 18.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 100,
+        "kod": "KR-C-KR-7,5X11",
+        "nazwa": "CENÓWKA KREDOWA 7,5X11 10 SZT",
+        "cena": 12.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 101,
+        "kod": "KR-C-KR-8,5X9",
+        "nazwa": "STOJACZEK KREDOWY 8,5X9 10 SZT",
+        "cena": 17.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 102,
+        "kod": "KR-C-KS-CZ",
+        "nazwa": "CENÓWKA KARTONOWA ŚREDNIA 6,8X4 CZERWONA",
+        "cena": 4.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 103,
+        "kod": "KR-C-KS-N",
+        "nazwa": "CENÓWKA KARTONOWA ŚREDNIA 6,8X4 NIEBIESKA",
+        "cena": 4.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 104,
+        "kod": "KR-C-KS-Z",
+        "nazwa": "CENÓWKA KARTONOWA ŚREDNIA 6,8X4 ZIELONA",
+        "cena": 4.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 105,
+        "kod": "KR-C-KS-ZT",
+        "nazwa": "CENÓWKA KARTONOWA ŚREDNIA 6,8X4 ŻÓŁTA",
+        "cena": 4.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 106,
+        "kod": "KR-CF-10-CZ",
+        "nazwa": "CENÓWKA SAM.10 ETYKIET 6,6X2,3 CZER.20A",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 107,
+        "kod": "KR-CF-10-NB",
+        "nazwa": "CENÓWKA SAM.10 ETYK.6,6X2,3 NIE-BIA.20A",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 108,
+        "kod": "KR-CF-20-PO",
+        "nazwa": "CENÓWKA SAM.20 ETYKIET 3,4X2,3 POM.20ARK",
+        "cena": 6.26,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 109,
+        "kod": "KR-CF-6-CZ",
+        "nazwa": "CENÓWKA SAM.6 ETYKIET 6,6X3,8 CZER.20ARK",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 110,
+        "kod": "KR-CF-6-PO",
+        "nazwa": "CENÓWKA SAM.6 ETYKIET 6,3X3,8 POM.20ARK",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 111,
+        "kod": "KR-CF-6-ZT",
+        "nazwa": "CENÓWKA SAM.6 ETYKIET 6,3X3,8 ŻÓŁ.20ARK",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 112,
+        "kod": "AI-BPS-50",
+        "nazwa": "GAŚNICA 15X15 ISO",
+        "cena": 14.0,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 113,
+        "kod": "AI-EF19",
+        "nazwa": "KIERUNEK DROGI EWAKUACYJNEJ",
+        "cena": 13.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 114,
+        "kod": "AI-HF20",
+        "nazwa": "WYJŚCIE EWAKUACYJNE 20X40",
+        "cena": 31.6,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 115,
+        "kod": "AI-ID05",
+        "nazwa": "OBIEKT MONITOROWANY",
+        "cena": 2.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 116,
+        "kod": "AI-ID05W",
+        "nazwa": "OBIEKT MONITOROWANY /PRYL.OD WEWN./",
+        "cena": 2.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 117,
+        "kod": "AI-ID85W",
+        "nazwa": "OBIEKT MONITOROWANY /PRYL.OD WEWN./",
+        "cena": 2.1,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 118,
+        "kod": "AI-ID86",
+        "nazwa": "MŁ.DO L.18 I OS.NIETRZ.ALKOH.NIE SPRZ.",
+        "cena": 1.75,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 119,
+        "kod": "AI-IG15",
+        "nazwa": "TELEFONY ALARMOWE",
+        "cena": 3.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 120,
+        "kod": "AI-LB68",
+        "nazwa": "ZAKAZ SPRZEDAŻY NAPOJÓW ENERGETYCZNYCH 14X19 CM",
+        "cena": 4.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 121,
+        "kod": "AI-LC08",
+        "nazwa": "OTWARTE - ZAMKNIĘTE",
+        "cena": 5.65,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 122,
+        "kod": "AI-LC08-SZ",
+        "nazwa": "OTWARTE - ZAMKNIĘTE SZARE",
+        "cena": 5.7,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 123,
+        "kod": "AI-LC10",
+        "nazwa": "SPOŻYWANIE ALKOHOLU SZKODZI ZDROWIU",
+        "cena": 5.65,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 124,
+        "kod": "AI-LC12",
+        "nazwa": "ZARAZ WRACAM",
+        "cena": 5.65,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 125,
+        "kod": "AI-LC27-E",
+        "nazwa": "MŁODZ.DO L.18 PAPIER.I WYR.TYT.NI.E-PAPIEROSÓW",
+        "cena": 5.65,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 126,
+        "kod": "AI-LC36",
+        "nazwa": "MŁ.DO L.18 I OS.NIETRZ.ALKOH.NIE SPRZ.",
+        "cena": 5.65,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 127,
+        "kod": "AI-LD08-SZ",
+        "nazwa": "GODZINY OTWARCIA  - SZARY",
+        "cena": 7.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 128,
+        "kod": "AI-LD30",
+        "nazwa": "OBIEKT MONITOROWANY",
+        "cena": 7.3,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 129,
+        "kod": "PT-W-14/4/26",
+        "nazwa": "WORECZKI HDPE 14/4/26",
+        "cena": 9.9,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 130,
+        "kod": "PT-W-14/4/32",
+        "nazwa": "WORECZKI HDPE 14/4/32",
+        "cena": 13.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 131,
+        "kod": "PT-WS-10X10",
+        "nazwa": "WORECZKI STRUNOWE 10X10 100 SZT",
+        "cena": 2.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 132,
+        "kod": "PT-WS-10X15",
+        "nazwa": "WORECZKI STRUNOWE 10X15 100 SZT.",
+        "cena": 4.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 133,
+        "kod": "PT-WS-15X20",
+        "nazwa": "WORECZKI STRUNOWE 15X20 100 SZT.",
+        "cena": 6.95,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 134,
+        "kod": "PT-WS-20X25",
+        "nazwa": "WORECZKI STRUNOWE 20X25 100 SZT.",
+        "cena": 13.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 135,
+        "kod": "PT-WS-20X30",
+        "nazwa": "WORECZKI STRUNOWE 20X30 100 SZT.",
+        "cena": 18.7,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 136,
+        "kod": "PT-WS-25X35",
+        "nazwa": "WORECZKI STRUNOWE 25X35 100 SZT.",
+        "cena": 21.5,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 137,
+        "kod": "PT-WS-4X6",
+        "nazwa": "WORECZKI STRUNOWE 4X6 100 SZT.",
+        "cena": 1.2,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 138,
+        "kod": "PT-WS-5X7",
+        "nazwa": "WORECZKI STRUNOWE 5X7 100 SZT.",
+        "cena": 1.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 139,
+        "kod": "PT-WS-6X8",
+        "nazwa": "WORECZKI STRUNOWE 6X8 100 SZT.",
+        "cena": 1.7,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 140,
+        "kod": "PT-WS-7X10",
+        "nazwa": "WORECZKI STRUNOWE 7X10 100 SZT.",
+        "cena": 2.4,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 141,
+        "kod": "PM-WM-120-10",
+        "nazwa": "WOREK NA ŚMIECI 120L 10 SZT.",
+        "cena": 5.8,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 142,
+        "kod": "PM-WM-35-15",
+        "nazwa": "WOREK NA ŚMIECI 35L 15 SZT.",
+        "cena": 3.2,
+        "kategoria": "próba"
+    },
+    {
+        "seq": 143,
+        "kod": "PM-WM-60-10",
+        "nazwa": "WOREK NA ŚMIECI 60L 10 SZT.",
+        "cena": 3.2,
+        "kategoria": "próba"
+    }
+]

@@ -1,0 +1,93 @@
+[
+    {
+        "seq": 13,
+        "kod": "ABM-Z-WC",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA CZAPKI",
+        "cena": 6.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 14,
+        "kod": "ABM-Z-WP",
+        "nazwa": "ZAWIESZKA NA KRATĘ NA PIŁKĘ",
+        "cena": 5.5,
+        "kategoria": "12"
+    },
+    {
+        "seq": 15,
+        "kod": "ABM-Z-Z-CH",
+        "nazwa": "ZAWIESZKA NA KRATĘ ZYGZAK CHROMOWANA",
+        "cena": 6.6,
+        "kategoria": "12"
+    },
+    {
+        "seq": 16,
+        "kod": "ABM-ZS-7B-CH",
+        "nazwa": "ZAWIESZKA NA ŚCIANĘ Z 7 BOLCAMI CHROMOWANA",
+        "cena": 8.5,
+        "kategoria": "12"
+    },
+    {
+        "seq": 17,
+        "kod": "ABM-Z-P-15-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15CM CHROM",
+        "cena": 2.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 18,
+        "kod": "ABM-Z-P-15-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 15  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 3.9,
+        "kategoria": "12"
+    },
+    {
+        "seq": 19,
+        "kod": "ABM-Z-P-25-EURO-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 25CM CHROM",
+        "cena": 2.4,
+        "kategoria": "krata"
+    },
+    {
+        "seq": 20,
+        "kod": "ABM-Z-P-25-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA POJEDYNCZA NA PERF. 25  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 5.5,
+        "kategoria": "krata"
+    },
+    {
+        "seq": 21,
+        "kod": "ABM-Z-PD-15-EURO-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA PERF. 15CM CHROM",
+        "cena": 3.5,
+        "kategoria": "krata"
+    },
+    {
+        "seq": 22,
+        "kod": "ABM-Z-PD-16-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA PERF. 16  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 5.6,
+        "kategoria": "12"
+    },
+    {
+        "seq": 23,
+        "kod": "ABM-Z-PD-25-EURO-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA PERF. 25CM CHROM",
+        "cena": 5.0,
+        "kategoria": "12"
+    },
+    {
+        "seq": 24,
+        "kod": "ABM-Z-PD-26-EURO-SZ-CH",
+        "nazwa": "ZAWIESZKA PODWÓJNA NA PERF. 26  Z OSŁONKĄ I SZYLDEM CHROM",
+        "cena": 7.2,
+        "kategoria": "12"
+    },
+    {
+        "seq": 25,
+        "kod": "A-KX-Z-7-01",
+        "nazwa": "ZAWIESZKA NA OWAL ŁUKOWA RAL 9006 DR. STR",
+        "cena": 27.0,
+        "kategoria": "12"
+    }
+]
