@@ -1,0 +1,14 @@
+Copyright (c) 2024-2026 Jarek Putaj
+
+All rights reserved.
+
+This software and associated files (the "Software") are the exclusive property of the author.
+No part of the Software may be copied, modified, distributed, published, sublicensed,
+sold, or used in any form without explicit written permission from the author.
+
+The Software is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a particular
+purpose and noninfringement. In no event shall the author be liable for any claim,
+damages or other liability arising from the use of the Software.
+
+Unauthorized use, copying, or distribution of this Software is strictly prohibited.
